@@ -1,0 +1,7 @@
+# PlatformIO: Build-Artefakte gehören nach ~/.pio-builds/wetterstation/ (siehe platformio.ini).
+# Falls doch etwas hier landet, nicht syncen:
+.pio/
+.vscode/
+*.bin
+*.elf
+secrets.h
